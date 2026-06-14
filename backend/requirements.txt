@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+google-generativeai
+httpx
+faker
+pydantic
+requests
